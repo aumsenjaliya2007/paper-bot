@@ -16,9 +16,9 @@
    "qty": 2639,
    "risk_usd": 1043.7899994697298,
    "rr": 5.76,
-   "last_price": 864.7000122070312,
-   "bars_held": 2,
-   "last_ts": "2026-12-21T18:30:00+00:00"
+   "last_price": 861.5499877929688,
+   "bars_held": 3,
+   "last_ts": "2026-12-22T18:30:00+00:00"
   }
  ],
  "signals_seen": [
@@ -28,7 +28,7 @@
   "HDFCBANK.NS|1d|W|2026-12-10 18:30:00+00:00"
  ],
  "closed_count": 3,
- "usd_per_inr": 0.01078186893570256,
+ "usd_per_inr": 0.010775629608778349,
  "last_email_date": "2026-12-21",
  "final_sent": false
 }
